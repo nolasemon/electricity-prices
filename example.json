@@ -77,7 +77,7 @@
                 }
             },
             "high_price": {
-                "threshold": 150.0,
+                "threshold": 151.0,
                 "periods": [
                     {
                         "start": "2026-12-10T07:45:00+01:00",
